@@ -1,0 +1,75 @@
+title: Repository Basics
+metadata:
+  id: REPO.Basics
+  type: ControlCatalog
+  gemara-version: ""
+  version: "2026.12"
+  description: |
+    Basic files a project folder should have, plus a check for a committed
+    .env file.
+  author:
+    id: "Rozerxshashank"
+    name: "Shashank"
+    type: Human
+controls:
+  - id: REPO.Basics.CN01
+    title: README
+    objective: |
+      Explain what the project is and how to use it.
+    group: REPO.Basics.Docs
+    assessment-requirements:
+      - id: REPO.Basics.CN01.AR01
+        text: |
+          The project root MUST contain a non-empty README file.
+        applicability:
+          - basic
+          - recommended
+        state: Active
+    state: Active
+  - id: REPO.Basics.CN02
+    title: License
+    objective: |
+      Say how the project can be used and shared.
+    group: REPO.Basics.Docs
+    assessment-requirements:
+      - id: REPO.Basics.CN02.AR01
+        text: |
+          The project root MUST contain a LICENSE file.
+        applicability:
+          - basic
+          - recommended
+        state: Active
+    state: Active
+  - id: REPO.Basics.CN03
+    title: Security policy
+    objective: |
+      Tell people how to report a vulnerability privately.
+    group: REPO.Basics.Security
+    assessment-requirements:
+      - id: REPO.Basics.CN03.AR01
+        text: |
+          The project MUST contain a SECURITY.md file at its root or in .github/.
+        applicability:
+          - recommended
+        state: Active
+    state: Active
+  - id: REPO.Basics.CN04
+    title: No committed secrets
+    objective: |
+      Don't commit credentials, and have a .gitignore to help with that.
+    group: REPO.Basics.Security
+    assessment-requirements:
+      - id: REPO.Basics.CN04.AR01
+        text: |
+          The project root MUST NOT contain a .env file.
+        applicability:
+          - basic
+          - recommended
+        state: Active
+      - id: REPO.Basics.CN04.AR02
+        text: |
+          The project root MUST contain a .gitignore file.
+        applicability:
+          - recommended
+        state: Active
+    state: Active
